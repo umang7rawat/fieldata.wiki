@@ -12,7 +12,7 @@ Download the Fieldata app through -
 ## Start Survey
 Tap **Fill Blank Form** to start the survey. After completing the survey click **Save Form and Exit**.
 
-**Note: **- _Swipe right for the next question/screen and left for the previous._
+**Note**:- _Swipe right for the next question/screen and left for the previous._
 
 ## Send final form on the server 
 * Tap **Send Finalized Form**
