@@ -7,7 +7,7 @@ Download the Fieldata app through -
 * Tap **Get Blank Form**
 * Select the form by clicking the **checkbox**
 * Tap **Get Selected**
-
+![Get Blank Form](https://github.com/umang7rawat/fieldata/blob/main/Get%20blank.png)
 ## Start Survey
 Tap **Fill Blank Form** to start the survey. After completing the survey click **Save Form and Exit**.
 
