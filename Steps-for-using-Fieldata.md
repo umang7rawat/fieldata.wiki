@@ -1,6 +1,4 @@
-# Steps for using Fieldata
-
-Download the Fieldata app through - 
+Download the Fieldata app through - _fieldata_
 ## Login through credential
 ![Login Image](https://github.com/umang7rawat/fieldata/blob/main/login.png)
 
