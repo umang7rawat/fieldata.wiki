@@ -2,7 +2,7 @@
 
 Download the Fieldata app through - 
 ## Login through credential
-
+![Login Image](login.png)
 ## Get Blank Form
 * Tap **Get Blank Form**
 * Select the form by clicking the **checkbox**
